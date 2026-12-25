@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798167973|22241109';
+const CACHE_VERSION = '1798168592|13617791';
 /** @type {string} */
 const CACHE_PREFIX = 'Face Racers-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
